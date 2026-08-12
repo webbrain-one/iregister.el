@@ -125,6 +125,10 @@ You can also try to bind `iregister' functions in the following way:
 
 Anyway change the key bindings to your liking.
 
+**Note:** The `max-mini-window-height` variable controls the maximum height of the minibuffer.
+It is recommended to set it to a larger value (e.g., `0.5`) to see more context when browsing
+registers interactively.
+
 ### Contribution
 
 All contributions are much welcome and appreciated!
